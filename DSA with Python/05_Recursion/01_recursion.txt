@@ -1,0 +1,17 @@
+What is Recursion?
+Recursion is a programming technique in which a function 
+calls itself to solve a problem.
+
+In simple words:
+A function performs a task by calling itself with a 
+smaller or simpler version of the same problem.
+
+Why is it necessary?
+Without a stopping condition, the function would keep 
+calling itself indefinitely until Python raises a 
+RecursionError.
+
+Component	    || Purpose
+===========================================
+Base Case	    || Stops recursion
+Recursive Case  || Calls the function again
