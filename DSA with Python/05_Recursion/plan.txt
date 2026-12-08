@@ -1,0 +1,11 @@
+Day	Topics	Difficulty
+Day 1	Basic recursion, factorial, maximum, array sum, reverse array	Easy
+Day 2	Count digits, sum digits, reverse number, palindrome number	Easy
+Day 3	Reverse string, palindrome string, vowels, traversal	Easy
+Day 4	Array recursion, sum, maximum, minimum, searching	Easy–Medium
+Day 5	Multiple recursion calls, Fibonacci, recursion tree	Medium
+Day 6	Subsequences and string subsequences	Medium
+Day 7	Subsets and backtracking introduction	Medium
+Day 8	Generate permutations, combinations	Medium–Hard
+Day 9	Backtracking problems and maze problems	Hard
+Day 10	Grand Revision + Grand Test	Assessment
